@@ -1,0 +1,1702 @@
+{
+    "name": "New Translation (rename this to your language)",
+    "description": "Describe your translation in here. Keep in mind to credit any contributors, as this willbe shown within the game's locale settings menu.",
+    "version": "1.0.2",
+    "buildings": {
+        "animalcorpsedsc": "",
+        "corpse": "???",
+        "corpsedsc": "",
+        "glassshardsdsc": "",
+        "shadecrawlerdsc": "",
+        "cavetickdsc": "",
+        "gratedsc": "",
+        "animalcorpse": "Hayvan cesedi"
+    },
+    "moodles": {
+        "braindamage4dsc": "...",
+        "hollowdsc": "",
+        "depression3": "Depresif",
+        "depression1": "Kötü hisli",
+        "overweight4": "Obez",
+        "overweight3": "Şişman",
+        "overweight1": "Şişko",
+        "cold4": "Ölümcül donma",
+        "cold3": "Hipotermi",
+        "hot2": "Sıcak",
+        "thirst2": "Dehidre",
+        "thirst1": "Susamış",
+        "hunger6": "Tok",
+        "hunger3": "Çok aç",
+        "hunger2": "Aç",
+        "tired2": "Yorgun",
+        "asleep": "Uyku",
+        "sepsis1": "Sepsis",
+        "infected4": "Hayati tehlikeli enfeksiyon",
+        "infected1": "Enfeksiyon",
+        "infected2": "Acılı enfeksiyon",
+        "internalBleed": "İç kanama",
+        "bleeding1": "Hafif kanama",
+        "bleeding2": "Kanama",
+        "bleeding3": "Ağır kanama",
+        "bleeding4": "Katastropik kanama",
+        "drugoverdose": "Uyuşturucu ",
+        "shock": "Şok",
+        "pain1": "Rahatsızlık",
+        "pain2": "Acı",
+        "pain3": "Ağır acı",
+        "thoraxdestroyed": "Akciğer yetmezliği",
+        "braindamage2": "Nörolojik hasar",
+        "braindamage3": "Ağır nörolojik kötüleşme",
+        "braindamage4": "Komatoz",
+        "trauma1": "Anksiyete",
+        "trauma2": "Korku",
+        "trauma3": "Travma",
+        "happy2": "Heyecanlı",
+        "happy3": "Mutlu",
+        "impairedspeech": "İşitme zorluğu",
+        "deaf3": "İşitme kaybı",
+        "deaf4": "Ağır işitme kaybı",
+        "irradiated2": "Radyasyon hastalığı",
+        "barotrauma1": "Yüksek basınç",
+        "barotrauma2": "Çok yüksek basınç",
+        "energized": "Enerjik",
+        "hollow": "Boş",
+        "badsleep": "Kötü uyku kalitesi",
+        "laststand": "Hayata tutunuş",
+        "adrenaline": "Adrenalin",
+        "dirty1": "Kirli",
+        "dirty2": "Çok kirli",
+        "rnrs": "Seri nörön rejenarasyon hastalığı",
+        "rippedeye": "Yarım-kör",
+        "rippedeyes": "Kör",
+        "amputation": "Ampüte",
+        "keratinbooster": "Güçlenmiş yenilenme",
+        "prosthesis": "Protez uzuv",
+        "cantbreathedsc": "",
+        "fibrillation1dsc": "",
+        "bleeding1dsc": "Küçük bir yaradan kan çıkıyor. Şuanlık bir tehlike yok. ",
+        "unconsciousdsc": "Dışarıdan gelen uyarılara tepki yok. İyi geceler.",
+        "incapacitateddsc": "Ayakta kalamıyorsun, düşünemiyorsun. Neredeyse hiçbirşey hissetmiyorsun.",
+        "asleepdsc": "Kestiriyorsun.",
+        "tired1dsc": "",
+        "tired3dsc": "GERÇEKTEN kestirme zamanı.",
+        "thirst1dsc": "Azıcık ",
+        "underweight1dsc": "Biraz kilo almayı dene.",
+        "depression1dsc": "Olayın gerçekliğini algılamaya başlıyorsun. Dikkatini dağıtmaya çalış.",
+        "happy1dsc": "Şuanki halinle memnunsun.",
+        "happy2dsc": "",
+        "happy4dsc": "Dünyanın tepesindesin, ilerideki yola kendi iraden ile şekil veriyorsun. Hiçbir şey seni durduramaz! ",
+        "dirty1dsc": "Küçük bir ",
+        "focuseddsc": "<i>Bugün ikimiz de ölüyoruz. Fakat birimiz, diğerinden daha sonra.",
+        "focuseddscalt": "<i>Özgürlüğünü alma zamanı.",
+        "focused": "FOKUSLU",
+        "clawdamage2": "Kırılmış pençeler",
+        "clawdamage1": "Körelmiş pençeler",
+        "highimmunity": "Güçlü bağışıklık",
+        "lowimmunity": "Düşük bağışıklık",
+        "rippedjaw": "Biçimsiz",
+        "tachycardia": "Taşikardi",
+        "bradycardia": "Bradikardi",
+        "hemothorax": "Hemotoraks",
+        "barotrauma3": "Barotravma",
+        "barotrauma4": "Kritik barotravma",
+        "irradiated4": "Çernobil takıntılı",
+        "irradiated3": "Ağır radyasyon hastalığı",
+        "irradiated1": "Rahatsız",
+        "encumbered1": "Ağır yük",
+        "encumbered2": "Yüklenmiş",
+        "encumbered3": "Çok yüklenmiş",
+        "encumbered4": "",
+        "deaf2": "Bozunmuş işitme",
+        "happy4": "Neşe dolu",
+        "happy1": "Memnun",
+        "trauma4": "Savaş bunalımı",
+        "depression2": "Hüzünlü",
+        "depression4": "Acınası",
+        "overweight2": "Fazla kilolu",
+        "underweight1": "Az kilolu",
+        "underweight2": "Sıska",
+        "cold2": "Soğuk",
+        "hot3": "Hipertermi",
+        "sick3": "Hasta",
+        "sick4": "Yüksek derecede hasta",
+        "tired4": "Yarı-uykuda",
+        "tired3": "Çok yorgun",
+        "confused2": "Çok kafası karışmış",
+        "confused1": "Kafası karışmış",
+        "unconscious": "Baygın",
+        "concussion": "Konküzyon",
+        "sepsis2": "Ağır sepsis",
+        "sepsis3": "Septik şok",
+        "infected3": "Ağır enfeksiyon",
+        "pain4": "İşkence",
+        "pulmonaryembolism": "Pulmoner embolizm",
+        "stroke": "Felç",
+        "cardiacarrest": "Kalp durması",
+        "overdose1": "Afyonlu",
+        "overdose2": "Uyuşturulmuş",
+        "overdose3": "Aşırı uyuşturulmuş",
+        "overdose4": "Aşırı afyon dozu",
+        "withdrawal1": "Afyon isteği",
+        "withdrawal2": "Yoksunluk",
+        "withdrawal3": "Aşırı yoksunluk",
+        "withdrawal4": "Yoksunluktan ölüm",
+        "stimulated": "Uyarılmış",
+        "exertion4": "Tamamen nefessiz",
+        "exertion3": "Çok nefessiz",
+        "exertion2": "Nefessiz",
+        "exertion1": "Hafifçe nefessiz",
+        "brokenneck": "Çatlamış boyun",
+        "brokenribs": "Çatlamış göğüş kemiği",
+        "brokenbone": "Çatlamış kemik",
+        "dislocation": "Çıkık eklem",
+        "confused3": "Bayılmak üzere",
+        "tired1": "Uykulu",
+        "hunger5": "İyi yemiş",
+        "hunger4": "Aşırı aç",
+        "hunger1": "Hafif açlık",
+        "pain4dsc": "Kafa kırıcı acı. Hareket etkilenmiş durumda. Ölüm şuan daha mantıklı geliyor. Mutsuzluk hızlıca artıyor.",
+        "shockdsc": "İşkenceden şoka giriliyor.",
+        "pain3dsc": "Yarım baygın, zihin acıdan sisli. Mutsuzluk artıyor.",
+        "pain1dsc": "Hafif acı hissediliyor.",
+        "venom4dsc": "Kanın hayatı devam ettirebilecek bir şey yerine daha çok marmelatı andırıyor.",
+        "venom3dsc": "Kan yolunda bulunan yüksek derecede hemotoksin, kan akışını zorlaştırıp alyuvarlarını öldürüyor. Sağlığını kontrol et.",
+        "venom1dsc": "Kan yolunda hafif hemotoksin belirtileri. Seni bir şey ısırdı mı?",
+        "overdose4dsc": "Akciğer yetmezliği. Uyuşturucu bol bir zindelik hissi yaşıyorsun.",
+        "withdrawal1dsc": "Bir tane daha şırınga enjeksiyonu istiyorsun.",
+        "withdrawal2dsc": "Bedenin bir tane daha enjeksiyon için çaresiz. Kusmak istiyorsun... Bu çok kötü hissettiriyor.",
+        "withdrawal3dsc": "Kendini bir parça tutmakta zorlanıyorsun, titriyorsun, herhangi bir rahatlama için çaresizsin. Bok gibi hissettiriyor. Afyon bul.",
+        "hunger1dsc": "Yemek yemek kötü bir fikir olmazdı.",
+        "confused1dsc": "Kafan karmaşık.",
+        "confused3dsc": "",
+        "sepsis3dsc": "<i>Sen ölüm için duramadın, o yüzden ölüm senin için durdu.</i>\nDolaşım sistemi çöküşü yakın.",
+        "tired4dsc": "Zar zor ayakta, yorgunluktan bayılmak üzere.",
+        "tired2dsc": "Kestirme zamanı.",
+        "sick2": "Mide bulantısı",
+        "sick1": "Hafif mide bulantısı",
+        "thirst4": "Kurumuş",
+        "thirst3": "Aşırı susamış",
+        "dislocatedjaw": "Çıkık çene",
+        "dislocatedspine": "Çıkık omurga"
+    },
+    "other": {
+        "runsetmindwipeddsc": "...",
+        "gamesetmastervolumedsc": "",
+        "gamesetmusicvolumedsc": "",
+        "underwaterchars": "blö",
+        "layertitletutorial": "",
+        "layermodifier0": "Sisli",
+        "layermodifier1": "Sıcak",
+        "layermodifier2": "Kavurucu",
+        "layermodifier3": "Soğuk",
+        "layermodifier4": "Dondurucu",
+        "layermodifier5": "Sel basmış",
+        "layermodifier6": "Kurumuş",
+        "layermodifier7": "Yağmurlu",
+        "layermodifier15": "Stabil",
+        "layermodifier0dsc": "Burası beklentiden daha sisli hissettiriyor.",
+        "layermodifier1dsc": "Buradaki hava beklentiden daha sıcak.",
+        "layermodifier2dsc": "Buradaki hava beklentiden çok daha sıcak!",
+        "layermodifier3dsc": "Buradaki hava beklentiden daha soğuk.",
+        "geninstantiatingchunks": "Yeni bir alan yaratılıyor...",
+        "genpreprocessing": "Renkler düzeltiliyor...",
+        "gencreatingbackground": "Arkaplan oluşturuluyor...",
+        "gencreatingterrain": "Üstünde durulacak yer yaratılıyor...",
+        "strength": "Güç",
+        "currentlevel": "Şuanki beceri seviyesi",
+        "skillup": "",
+        "air": "Hava",
+        "glass": "Cam",
+        "plastic": "Plastik",
+        "clay": "Kil",
+        "granite": "Granit",
+        "marble": "Mermer",
+        "toxirock": "",
+        "lemonade": "Limonata",
+        "soda": "Soda",
+        "milk": "Süt",
+        "urine": "Limonata",
+        "bleach": "Çamaşir suyu",
+        "energydrink": "Enerji içeceği",
+        "oliveoil": "Zeytinyağı",
+        "icecream": "Dondurma",
+        "radwater": "Temiz su",
+        "yogurt": "Yoğurt",
+        "hotsauce": "Acı sos",
+        "chloroform": "Kloroform",
+        "mercury": "Merkür",
+        "ketchup": "Ketçap",
+        "powderedmilk": "Süt tozu",
+        "morphine": "Morfin",
+        "heroin": "Eroin",
+        "fentanyl": "Fentanil",
+        "opium": "Afyon",
+        "keratinbooster": "Keratin-güçlendiricisi",
+        "painkillers": "Ağrıkesiciler",
+        "disinfectant": "Dezenfektan",
+        "blood": "Kan",
+        "redblood": "Kırmızı kan",
+        "alienblood": "Uzaylı kanı",
+        "antiserum": "Antiserum",
+        "antibiotics": "Antibiyotikler",
+        "sleepingpills": "Uyku pilleri",
+        "antidepressants": "Antidepresan",
+        "antirad": "Anti-radyasyon",
+        "braingrow": "Beyin besleyici",
+        "mindwipe": "Zihinsil",
+        "streptokinase": "Streptokinaz",
+        "icedtea": "Soğuk çay",
+        "soup": "Çorba",
+        "cereal": "Mısır gevreği",
+        "coffee": "Kahve",
+        "biochem": "Biyo-kem sıvısı",
+        "water": "Su",
+        "groundwater": "Kaynak suyu",
+        "dirtywater": "Kirli su",
+        "lumalgae": "Parlakalge",
+        "magma": "Magma",
+        "oil": "Petrol",
+        "sap": "Ağaç reçinesi",
+        "Head": "Kafa",
+        "UpTorso": "Göğüs kafesi",
+        "DownTorso": "Karın",
+        "UpArmF": "Yukarı sağ kol",
+        "DownArmF": "Sağ ön kol",
+        "HandF": "Sağ el",
+        "UpArmB": "Yukarı sol kol",
+        "DownArmB": "Sol ön kol",
+        "HandB": "Sol el",
+        "FootF": "Sağ ayak",
+        "FootB": "Sol ayak",
+        "HeadShort": "Kafa",
+        "UpTorsoShort": "Göğüs",
+        "DownTorsoShort": "Karın",
+        "UpArmFShort": "Kol",
+        "DownArmFShort": "Kol",
+        "HandFShort": "El",
+        "UpArmBShort": "Kol",
+        "DownArmBShort": "Kol",
+        "HandBShort": "El",
+        "ThighFShort": "Bacak",
+        "CrusFShort": "Bacak",
+        "FootFShort": "Pati",
+        "ThighBShort": "Bacak",
+        "CrusBShort": "Bacak",
+        "FootBShort": "Pati",
+        "experiment": "Deney",
+        "mouth": "Ağız",
+        "char0desc": "[AİLE] \"Köpekdişi\"\n[ÇAĞIRMA_SÖZÜ] \"N-Ne? Ben mi? Gitme zamanım mı?\"\n[BAŞARI_TAHMİNİ] \"0.00374%\"\n[NOTLAR] \"İlgi çekici değil\"",
+        "char0quirks": "[KÖPEKDİŞİ] - Karnın teobromine iyi tepki göstermiyor.\n[BİYOLÜMİNESAN_GÖRÜŞ] - Acil bir vakada kendi ışık kaynağınsın.",
+        "milky": "Sütlü",
+        "dune": "Kumul",
+        "dunespecialtraderdsc": "Yiyecek.",
+        "clicktocontinue": "İlerlemek için tıkla...\nAtlamak için ESC",
+        "clicktocontinuealt": "İlerlemek için tıkla...",
+        "char0name": "[SAW-01] \"Deney\"",
+        "char1name": "[SAW-03] \"Sütlü\"",
+        "char1desc": "[AİLE] \"Köpekdişi\"\n[ÇAĞIRMA_SÖZÜ] \"İtaat edeceğim.\"\n[BAŞARI_TAHMİNİ] \"0.0103%\"\n[NOTLAR] \"Biraz kibirli\" ",
+        "char2name": "[SAW-12] \"Kumul\"",
+        "char2desc": "[AİLE] \"\"\n[ÇAĞIRMA_SÖZÜ] \"Hrrnnn.. Du-ne gitme zamanı..?\"\n[BAŞARI_TAHMİNİ] \"0.001%\"\n[NOTLAR] \"Iyy! Salyası akıyor!\"",
+        "char2quirks": "",
+        "characterunlock": "[ERİŞİM_ENGELLENDİ]",
+        "characterunlockdsc": "Açmak için önceki karakter ile bir sefer bitir ",
+        "presetunchipped": "Çipsiz",
+        "presetendless": "Sonsuz",
+        "runsettings": "Sefer ayarları",
+        "customsettings": "Özelleştirilmiş ayarlar",
+        "runsetunchipped": "Çipsiz",
+        "pauseexit": "Çık",
+        "pausereturn": "Geri git",
+        "tutorialwarningno": "Ne yaptığımın farkındayım!",
+        "tutorialwarningyes": "Basit eğitimi yap",
+        "tutorialwarning": "<size=150%>Gitmeden önce...\n\n<size=100%>Basit eğitim kursundan daha geçmedin. \nTamamen deneyimsiz başlamak istediğine emin misin?\n\nÖlümün neredeyse garantili.",
+        "rundivchallenges": "",
+        "rundivother": "Diğer",
+        "tabaudio": "Ses",
+        "tabvideo": "Vidyo",
+        "resettodefault": "Varsayılana geri döndür",
+        "pausesettingsdsc": "Çünkü oyun çok sesli",
+        "pausesettings": "Ayarlar",
+        "pausegiveupdsc": "Bu hayatı geride bırak",
+        "pausegiveup5dsc": "Beyin madden etrafındakiler ile bire bir olmak üzere.",
+        "pausegiveup5": "İNTRAKRANYEL PATLAYICI CİHAZ AKTİFLEŞTİRİLDİ",
+        "pausegiveup4": "Ölmek için bu kadar mı ısrarlısın?",
+        "pausegiveup3": "GERÇEKTEN emin misin?",
+        "pausegiveup2": "Emin misin?",
+        "pausegiveup": "Hayattan vazgeç",
+        "tabgame": "Oyun",
+        "tabinput": "Kontroller",
+        "tablanguage": "Dil",
+        "gamesetjump": "Zıpla",
+        "gamesetleft": "Sola hareket et",
+        "gamesetright": "Sağa hareket et",
+        "gamesetdown": "Eğil",
+        "gamesetup": "İleri haraket et",
+        "gamesetattack": "Savur",
+        "gamesetiteminteract": "Eşya kullan/bırak",
+        "gamesetthrow": "At",
+        "gamesetswitchhands": "El değiştir",
+        "gamesetragdoll": "",
+        "gamesetwoundview": "Sağlık paneli",
+        "gamesetcraft": "Zanaatkarlık menüsü",
+        "gamesetspeed1": "Normal hız",
+        "gamesetspeed2": "Hızlı",
+        "gamesetspeed3": "Süper hızlı",
+        "gamesetexpanddesc": "",
+        "copy": "Panoya kopyala",
+        "paste": "Panodan yapıştır",
+        "unarmed": "Hiçbir şey",
+        "containermaxweight": "Kapasite"
+    },
+    "character": [
+        {
+            "eatMediocre": [
+                "Eh...",
+                "Daha iyisini yemişliğim var...",
+                "...",
+                "Bu ne?",
+                "Mhh...",
+                "Gh..",
+                "...?",
+                "Tamam...",
+                "...Iy.",
+                "Meh...",
+                "Bu doku...",
+                "Bu tat...",
+                "Ih!",
+                "Üf...",
+                "Gerçekten mi?",
+                "Daha iyi olabilir.",
+                "Tadı... kabul edilebilir.",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "?"
+            ],
+            "verytired": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "..."
+            ],
+            "confused": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "...?"
+            ],
+            "depressed": [
+                "Bunu daha fazla kaldıramıyorum.",
+                "...Bunu neden deniyorum?",
+                "Sadece... bırakmalıyım...",
+                "Böyle daha devam edemem...",
+                "Devam... etmeli miyim?",
+                "Bunun bir amacı yok...",
+                "Lütfen... Beni daha iyi hissettirmek için herhangi bir şey...",
+                "Herhangi bir şey benim eziyetimi iyileştirebilir mi? Herhangi bir şey?",
+                "Bunun sadece durmasını istiyorum.",
+                "Bu şimdi benim hayatım... Harika.",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "..."
+            ],
+            "miserable": [
+                "İntihar etmek istiyorum.",
+                "Yaparım. Yaparım. Yemin ediyorum.",
+                "...Bunu niye deniyorum?",
+                "Hayatımı sonlandır.",
+                "Öldür beni. Öldür beni. Öldür beni. Lütfen öldür beni.",
+                "Uyanmamak istiyorum.",
+                "Bunu yapamam. Yapamam.",
+                "Sadece acı hissettmek için mi doğdum?",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "..."
+            ],
+            "refuse": [
+                "...",
+                "",
+                "",
+                "...",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "...",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "...",
+                "...",
+                "",
+                "",
+                "",
+                "",
+                "...",
+                "",
+                "",
+                "...",
+                "",
+                "",
+                "",
+                "...",
+                "",
+                "...",
+                "...?",
+                "",
+                ".....",
+                "",
+                "..."
+            ],
+            "seecorpse": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "...",
+                "...!"
+            ],
+            "seecorpsedesensitized": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "...."
+            ],
+            "hitbycreature": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "!!!!!!!!"
+            ],
+            "seeGravel": [
+                "Buradayız...",
+                "Tamam... Hadi bakalım.",
+                "Hazırım...",
+                "Bunu yapmam istememiştim...",
+                "Hadi gidelim.",
+                "Tamam. Hızlı hareket edelim.",
+                "Uuu!",
+                "Bu.. beklediğimden daha gri gözüküyor.",
+                "Çok... gri.",
+                "Bunun için hazır değilim.",
+                "Bunun iyi gideceğini umut ediyorum.",
+                "Tamam.. Aşağa inmem gerekiyor. Aşağa.",
+                "Korkunç gözüküyor.",
+                "Şuan neredeyim?",
+                "Bunun hakkında emin değilim.",
+                "..Hmmh...",
+                "Tamam...",
+                "Hareket edelim. Hızlıca.",
+                "Evet, bu kesinlikle bir mağara.",
+                "Ey! Hiç zaman kaybetmeyelim.",
+                "Podumda gerçekten hiçbir şey bırakmadılar...",
+                "Podum çok boş...",
+                "Hadi dışarı adım atalım.",
+                "*endişeli somurtma\"",
+                "Heyecanlıyım!",
+                "Bunun için heyecanlı değilim.",
+                "Burası oradan iyidir.",
+                "En azından orada ağzımda yemek ve kafamın üstünde çatı vardı...",
+                "Çoktan yukarıdaki arkadaşlarımı özlüyorum.",
+                "Beni burada gözleyebileceklerini sanmıyorum... Değil mi?",
+                "Aşağı gitmem gerek. Düz aşağı.",
+                "Hadi derine inelim.",
+                "Awwa..?",
+                "Hmm...",
+                "",
+                "Vvvveeee geldik!",
+                "Arkadaşlarımı yeniden görebileceğimi umuyorum.",
+                "MERHABA!! BURADA HİÇKİMSE VAR MI?!",
+                "",
+                "En azından hayattayım...",
+                "Yolculuğum bitti.",
+                "",
+                "Eğitimimi hatırladığımı umalım...",
+                "Çoktan arkadaşlarımı özlüyorum...",
+                "Evebeynim benden gurur duyardı...",
+                "Vay! ...Gri.",
+                "Çakıllı gözüküyor.",
+                "Bunların bayadır açıldğını görmedim.",
+                "Tanrım. Bu bok gibi olacak.",
+                "Bu eğlenceli olacak.",
+                "Aşağı in... Şeyi bulursam geri getir... Tamam..."
+            ],
+            "suicide": [
+                "",
+                "Bıktım. Sikerler böyle işi, kendimi de SENİ de sikeyim.",
+                "",
+                "Bu sikik dünyadan sonunda ayrılıyorum. "
+            ],
+            "angeronitem": [
+                "ÜF! Siktiğimin şeyi.. Grhh.."
+            ],
+            "eatGood": [
+                "Mmm!",
+                "Lezzetli.",
+                "Lezzetli!",
+                "",
+                "Tatlı.",
+                "Mm...",
+                "Harika!",
+                "Tatlı!",
+                "İyi!",
+                "Lezzetli yemek...",
+                "Lezzetli ısırık...",
+                "Tadı harika.",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "Tam da istediğim...",
+                "Mmmmm..."
+            ],
+            "gloomy": [
+                "Şeyler daha iyi olabilirdi."
+            ],
+            "fallscream": [
+                "AAAAH!!",
+                "AAAAHHH!",
+                "ANANII!",
+                "AAAAAAAA!",
+                "AAGHHAH!",
+                "",
+                "WAAAAHHH!",
+                "WOOAAAH!",
+                "",
+                "OOOOOHHH!",
+                "WHEEEAAAA!",
+                "OHH! AHHH!",
+                ""
+            ],
+            "loud": [
+                "SİKEYIM! Çok sesliydi...",
+                "AH! Çüş! Kulaklarım!",
+                "AHHH! Sikeyim... Kulaklarım çınlıyor...",
+                "",
+                "HAYIR!!! Aghhh, sikerim... Çok yüksek sesliydi..."
+            ],
+            "murderregret": [
+                "Niye... Niye yaptım lan ben bunu? ",
+                "Gh.. Tanrım.. Neden..?",
+                "Ben... Bu çok kötüydü.. Ben bir canvarım...",
+                "Nhh... Neden... Neden? O bizdendi..."
+            ],
+            "drillend": [
+                "...Bu çok uzun sürdü.",
+                "Yemin ederim ki o şeyin hiç ses geçirmezliği yoktu.",
+                "Çok uzun bir yolculuktu...",
+                "Hı..? Bu kadar mı?"
+            ],
+            "watchlike": [
+                "Bu saat-şeyini seviyorum. Rahatlatıcı."
+            ],
+            "dirty": [
+                "Üf... "
+            ]
+        },
+        {
+            "depressed": [
+                "",
+                ".................."
+            ],
+            "suicide": [
+                "",
+                "",
+                "",
+                "",
+                "..."
+            ],
+            "refuse": [
+                "...",
+                "",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "..."
+            ],
+            "seecorpse": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "..."
+            ],
+            "hitgroundhard": [
+                "",
+                "",
+                "",
+                "...!"
+            ],
+            "fallscream": [
+                "..!"
+            ],
+            "loud": [
+                "",
+                "",
+                "!......."
+            ]
+        },
+        {
+            "refuse": [
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "...",
+                "..."
+            ],
+            "opiated": [
+                "..."
+            ],
+            "opiatedsad": [
+                "..!"
+            ],
+            "braindamaged": [
+                "",
+                "...",
+                "...?",
+                "...!",
+                "......",
+                "...~",
+                "...@@",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                ".",
+                "###",
+                "",
+                ""
+            ],
+            "braindamagedresponse": [
+                "",
+                ".........?"
+            ]
+        }
+    ],
+    "notes": [
+        [
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/puppet",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/underweight",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/x",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/alone",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/brokenleg",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/experiment",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/dune",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/milky",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/wings",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": ""
+            }
+        ],
+        [
+            {
+                "Item2": "Sprites/noteDrawings/spider",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/pool",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/radiation",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/glowplant",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/lightbulb",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            }
+        ],
+        [
+            {
+                "Item2": "Sprites/noteDrawings/bloodbag",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/scientist",
+                "Item3": ""
+            },
+            {
+                "Item2": "Sprites/noteDrawings/drown",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            }
+        ],
+        [
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/sandvine",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/wallbiter",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            }
+        ],
+        [
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/wasteland",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/wasteland",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/pistol",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/waterbottle",
+                "Item3": "experiment"
+            }
+        ],
+        [
+            {
+                "Item2": "",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/laststand",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/thornback",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "Sprites/noteDrawings/thornback",
+                "Item3": "milky"
+            }
+        ],
+        [
+            {
+                "Item2": "Sprites/noteDrawings/xaloris",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            }
+        ],
+        [
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            }
+        ],
+        [
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            }
+        ],
+        [
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "dune"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "experiment"
+            },
+            {
+                "Item2": "",
+                "Item3": "milky"
+            }
+        ]
+    ],
+    "pdaNotes": [
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        },
+        {
+            "Item2": ""
+        }
+    ],
+    "main": {
+        "disinfectant": "Antiseptik Şişesi",
+        "spraybottle": "Sprey Şişesi",
+        "syringe": "Şırınga",
+        "burger": "Burger",
+        "banana": "Muz",
+        "bananadsc": "Tatlı, sarı bir meyve, görünüşe göre farklı bir gezegenden. Hafifçe radyoaktif.",
+        "burgerdsc": "Büyük, lezzetli bir yemek. Hem karnını, hem ruhunu doldurur!",
+        "pizzaslice": "Pizza dilimi",
+        "pancake": "Pankekler",
+        "bucketofchicken": "Bir kova tavuk",
+        "bucketofchickendsc": "Kovada olan birkaç tane tavuk butu. Çok doydurucu. Çok uzun bir raf ömrüne sahip.",
+        "bucketofnochicken": "Boş tavuk kovası",
+        "bucketofnochickendsc": "Boş bir tavuk kovası.",
+        "chips": "Cips",
+        "dogfood": "",
+        "milk": "Süt kartonu",
+        "chocolatemilk": "Çikolatalı süt şişesi",
+        "chocolatemilkdsc": "Bir litreye kadar sıvı tutan büyük bir plastik şişe.",
+        "ketchup": "Ketçap şişesi",
+        "bleach": "Çamaşır suyu şişesi",
+        "bleachdsc": "Çamaşır suyu tutmak amacıyla yapılan bir buçuk litrelik bir plastik şişe.",
+        "energydrink": "Enerji içeceği şişesi",
+        "coffee": "Kahve ",
+        "lemonade": "Limonata şişesi",
+        "foliage": "Yeşillik",
+        "dryfoliage": "Kurumuş yeşillik",
+        "shovel": "Metal kürek",
+        "pickaxe": "Kazma",
+        "lighter": "Çakmak",
+        "torch": "Meşale",
+        "cake": "Kek",
+        "bread": "Ekmek",
+        "charcoal": "Odun kömürü",
+        "firestarter": "Ateş başlatıcı",
+        "campfire": "Kamp ateşi",
+        "drillrepairkit": "Matkap tamir kiti",
+        "keratinbooster": "Keratin destekleyicisi",
+        "autoinjector": "Oto-enjektör",
+        "lcdscreen": "LCD ekran",
+        "canteen": "Matara",
+        "nondescriptcan": "Tanımlanamayan şişe",
+        "sodacan": "Soda kutusu",
+        "sodabottle": "Soda şişesi",
+        "flimsyknife": "Dayanıksız bıçak",
+        "craftingbottle": "Geçici şişe",
+        "plasticchunk": "Plastik parçası",
+        "rawcopper": "Çiğ bakır",
+        "titaniumsheet": "Titanyum levha",
+        "titaniumrod": "Titanyum çubuk",
+        "titaniumslab": "Titanyum basamak",
+        "processedcopper": "Dönüştürülmüş bakır",
+        "stick": "Çubuk",
+        "ilmenitechunk": "Ilmenite parçası",
+        "string": "İp",
+        "nails": "Çivi",
+        "canvas": "Tuval",
+        "woodpanel": "Tahta panel",
+        "woodcube": "Tahta küp",
+        "12gauge": "12-Kalibre saçma",
+        "casing": "Kovan",
+        "makeshiftrifle": "El yapımı tüfek",
+        "magazinebase": "Şarjör temeli",
+        "riflemagazine": "Tüfek şarjörü",
+        "smallmagazine": "Küçük şarjör",
+        "556round": "5.56 mermisi",
+        "boxof12gauge": "12-Kalibre Kutusu",
+        "9mmround": "9mm mermisi",
+        "shotgun": "Pompalı",
+        "rifle": "Tüfek",
+        "pistol": "Tabanca",
+        "largebattery": "Büyük bateri",
+        "mediumbattery": "Ortanca bateri",
+        "smallbattery": "Küçük bateri",
+        "wrench": "İngiliz anahtarı",
+        "makeshiftwrench": "El yapımı ingiliz anahtarı",
+        "tourniquet": "Turnike",
+        "icepack": "Buz paketi",
+        "geigercounter": "Geiger sayacı",
+        "plasmacutter": "Plasma kesici",
+        "climbingclaws": "Tırmanma pençeleri",
+        "dynamite": "Dinamit",
+        "jetpack": "Sırt roketi",
+        "popcorn": "Patlamış mısır",
+        "hoodie": "Kapüşonlu",
+        "belt": "Kemer",
+        "bandolier": "Fişeklik",
+        "latexgloves": "Latex eldivenler",
+        "headlamp": "Kafa lambası",
+        "bigpack": "Sırt çantası",
+        "aquapple": "Sulu elma",
+        "mp3player": "MP3 oynatıcısı",
+        "tutorialradio": "Eğitim radyosu",
+        "watch": "Elektronik saat",
+        "neuralbooster": "Sinirsel destekleyici",
+        "animalflesh": "Hayvan eti",
+        "rope": "Halat",
+        "trowel": "Mala",
+        "rake": "Tırmık",
+        "sickle": "Metal orak",
+        "machete": "Pala",
+        "heavydrill": "Ağır matkap",
+        "woodpitchfork": "Odun dirgen",
+        "flashlight": "El lambası",
+        "emergencylight": "Acil durum lambası",
+        "foliagemeal": "Yeşillik yemeği",
+        "alcohol": "Alkol şişesi",
+        "icetea": "Soğuk çay şişesi",
+        "applejuice": "Elma suyu kartonu",
+        "soup": "Çorba kasesi",
+        "waterjug": "Su matarası",
+        "cereal": "Mısır gevreği",
+        "cookies": "Kurabiye kutusu",
+        "steak": "Biftek",
+        "stonefruitopen": "Taş meyvesi",
+        "geofruit": "Geomeyve",
+        "stonefruitclosed": "Sıkışmış taş meyvesi",
+        "geofruitdsc": "Basit, ama lezzetli meyve. Geo-ağaçlarda yetişir. Kalorisi azdır, susuzluğu azaltır ve hızlı tahriş olur.",
+        "syringedsc": "İntravenöz bir şekilde sıvı enjekte edebilen 100ml'lik bir şırınga. El yapımı.",
+        "medkit": "Medikal kit",
+        "toolbox": "Alet çantası",
+        "box": "Karton kutu",
+        "boxdsc": "Ortanca büyüklükte karton kutu.",
+        "toolboxdsc": "Büyük, ağır bir çelik kutu. Aletleri tutmak için.",
+        "purse": "El çantası",
+        "legpouch": "",
+        "gravbag": "Yerçekim-Çanta",
+        "foliagebag": "Yeşillikten yapılmış çanta",
+        "trashbag": "Çöp torbası",
+        "trashbagdsc": "Büyük, siyah bir plastik torba.",
+        "bloodbaghuman": "Kırmızı kan torbası",
+        "antidepressants": "Antidepresan şişesi",
+        "antidepressantsdsc": "140 ml'lik antidepresan pil şişesi. Doz 20ml.",
+        "antibiotics": "Antibiyotik şişesi",
+        "antibioticsdsc": "100 ml'lik antibiyotik pil şişesi. Doz 20ml.",
+        "minifleshrebuilder": "Mini et tamir edici",
+        "minifleshrebuilderdsc": "",
+        "manualdefibrillator": "Manuel defilbratör",
+        "aed": "Otomatik yüzeysel defilbratör",
+        "fentanyl": "Fentanil şırıngası",
+        "fentanyldsc": "İntravenöz bir şekilde sıvı enjekte edebilen 100ml'lik bir şırınga. Bu şırınga acı giderici amacıyla kullanılmak üzere, seyreltilmiş fentanil ile birlikte. Aşırı doz uyarısı 20ml. ",
+        "painkillers": "Ağrı kesici şişesi",
+        "heroin": "Eroin şırıngası",
+        "opium": "Afyon şırıngası",
+        "opiumdsc": "İntravenöz bir şekilde sıvı enjekte edebilen 100ml'lik bir şırınga. Aşırı doz uyarısı 200ml.",
+        "lrd": "Y.D.C",
+        "lrddsc": "Genel travma şifası için yapılmış bir Yerel Diriltme Cihazı. Uvuz sağlığını arttırır, kanamayı yavaşlatır, acı giderici uyuşturucular ilave eder ve üstünde kullanılan ve bağlantılı olan uvuzları dezenfekte eder. Göğüste uygulanılrsa iç kanamayı yüksek derecede azaltır. Çalışması için en az 25ml YDC serumu gerekir.",
+        "heroindsc": "İntravenöz bir şekilde sıvı enjekte edebilen 150ml'lik bir şırınga. Bunun üzerinde uyarılar ya da sertifikasyonlar yazmıyor.",
+        "naloxone": "Nalokson şırıngası",
+        "naloxonedsc": "İntravenöz bir şekilde sıvı enjekte edebilen 100ml'lik bir şırınga. Üzerinde yazan ismin sadece başındaki \"N\" yi okuyabiliyorsun.",
+        "naltrexone": "Naltrekson şişesi",
+        "makeshiftlrd": "El yapımı Y.D.C",
+        "makeshiftlrddsc": "El yapımı bir Yerel Diriltme Cihazı. Birbirine bantlanmış gözüküyor. Üzerinde kullanılan uvuz ve bağlantılı uvuzların kas sağlığını arttırıl ve dezenfekte eder. Göğüste kullanılırsa hafifçe iç kanamayı azaltır. Çalışması için en as 25ml YDC serumu gerekir.",
+        "morphine": "Morfin şırıngası",
+        "morphinedsc": "İntravenöz bir şekilde sıvı enjekte edebilen 100ml'lik bir şırınga. Aşırı doz uyarısı 88ml.",
+        "rag": "Eski bez",
+        "ragdsc": "",
+        "analgesicgauze": "Medikal sargı bezi"
+    },
+    "pauseQuotes": {
+        "normal": [
+            "Durduruldu.",
+            "Çoktan ara mı veriyorsun?",
+            "Çoktan yoruldun mu?",
+            "Zaman durduruldu.",
+            "Bekleyeceğim.",
+            "Senin için bekliyorum.",
+            "Hey!",
+            "\"Gitmişken bana bir soda alma imkanın var mı?\"",
+            "Ve, zaman durmuş bulunmakta...",
+            "Saat durdu.",
+            "Beklememize izin ver.",
+            "Hey, işine bak!",
+            "Öğle yemeği zamanı mı?",
+            "Kendine bir atıştırmalık al.",
+            "Bunu yaptığını bilmiyorlar.",
+            "Tembel.",
+            "Merhaba!",
+            "Sessizlik için her zaman bir bedel vardır.",
+            "Yeniden buluşuyoruz.",
+            "Dünyadaki bütün zamana sahip değiliz, biliyorsun.",
+            "Her zaman izliyorum.",
+            "Ve, durdu...",
+            "Aklında bir şey mi var?",
+            "Bütün gün bekleyebilirim.",
+            "Dünya durdu. Çok sessiz.",
+            "Bacaklarını esnetmeyi unutma.",
+            "Bana gerekli olan bütün zaman ellerimde. Senin hakkında aynı şeyi söyleyemem.",
+            "Sonsuzlukta hapis.",
+            "Alo? Bu şey çalışıyor mu?",
+            "Sadece benim ne diyeceğimi merak ettiğin için mi zamanı durduruyorsun?",
+            "Yıldızlar seni izliyor.",
+            "Tam arkanda.",
+            "Burası senin düşünebildiğinden daha ilgi çekici.",
+            "Senin yüksek yetkililerin sana herşeyi söylemiyorlar."
+        ],
+        "combat": [
+            "Eğleniyorsun gibi.",
+            "Aa, hadi be!",
+            "Hey, izliyordum!",
+            "Bana bir uyarı verebilirdin en azından.",
+            "Daha işimiz bitmedi. Hadi, geri dön.",
+            "İşimiz bitip bitmediğine ben karar veririm.",
+            "Durdurulmayı sevmem.",
+            "Hiç eğlenceli değilsin.",
+            "Durduruldu. Neden?",
+            "Nezaketsiz. Ama tamam. Durduruldu.",
+            "Birisini bekletmek kötü bir tavırdır.",
+            "Durdurulmadı. Şaka!",
+            "Bu huyunu sevmiyorum.",
+            "Bana baş ağrısı vereceksin...",
+            "Bunu bilerek mi yapıyorsun? Hadi, devam et.",
+            "Hey, iyi yere geliyorduk!"
+        ],
+        "dying": [
+            "Bunu izlemek çok acıydı.",
+            "Korkak.",
+            "Hayal kırıklığı.",
+            "Gerçekten mi?",
+            "Sadece nefes al ve nefes ver.",
+            "O KADAR kötü değildi...",
+            "Vay, hala hayatta mısın?",
+            "Bir nefes al.",
+            "Daha iyi olabilirdi.",
+            "Ee, günün nasıl geçiyor?",
+            "",
+            "Yardım mı lazım? Tüh.",
+            "Trajedi...",
+            "Bunun seni kurtarmayacağını biliyorsun.",
+            "Biraz daha yaşayacağını sanmıştım.",
+            ""
+        ],
+        "happy": [
+            "Çok rahatlama.",
+            "Mutlu hayatta kalma!",
+            "",
+            "Büyük bir yalan.",
+            "Gerçekten kontrolde misin?",
+            "Kontrol altında olduğunu düşünmen çok komik. Devam et.",
+            "",
+            "",
+            "Bunun büyüklüğünü hiç anlayamazdın.",
+            "Kendi zekana bu kadar özgüven. Tatlı."
+        ],
+        "depressed": [
+            "",
+            "",
+            "Stresli misin?",
+            "Çok "
+        ],
+        "combatelder": [
+            "Bu iyi olamaz.",
+            "Kaç!",
+            "Bu biraz önemli gözüküyor.",
+            "Fokuslan.",
+            "Bu zamanı doğru kullan.",
+            "Yüzündeki görünüşü görmeliydin!",
+            "Yeni bir arkadaş edinmişsin!",
+            "Yemek olarak kalma.",
+            "Kazanabilirsin."
+        ]
+    }
+}
